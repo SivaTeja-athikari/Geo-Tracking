@@ -8,3 +8,10 @@
 #   http://developer.android.com/guide/developing/tools/proguard.html
 
 # Add any project specific keep options here:
+
+# RNFS - Prevent file I/O issues
+-keep class com.rnfs.** { *; }
+
+# Vector icons
+-keep class com.oblador.** { *; }
+-dontwarn com.horcrux.**
